@@ -1,0 +1,428 @@
+/* backround */
+body {
+  font-family: Arial, sans-serif;
+  background: #a796e8;
+}
+
+.NameBar {
+  margin-top: -10px;
+  padding: 10px 0 0 100px;
+  font-size: 20px;
+  text-align: right;
+}
+
+.TaskifyText {
+    margin: 0;
+    padding: 50px 0 0 0;
+    align-items: center;
+}
+
+.TaskifyText h1{
+  font-size: 50px;
+  text-align: center;
+}
+
+.TaskifyText p {
+  margin-top: -10px;
+  font-size: 25px;
+  text-align: center;
+}
+
+.TypeBar {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.TypeBar input {
+    width: 600px;
+    height: 45px;
+    font-size: 18px;
+    padding: 0px 10px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+}
+
+.TypeBar input:focus {
+    outline: none;
+    border-color: #66afe9;
+    box-shadow: 0 0 8px rgba(102, 175, 233, 0.6);
+}
+
+.TypeBar input:hover {
+    border-color: rgba(102, 175, 233, 0.6);
+    
+}
+
+/* + button */
+.addButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    margin-left: 10px;
+    background-color: #6b66c6;
+    color: white;
+    font-size: 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.addButton:hover {
+    background-color: #f6f6f8;
+    color: #000000;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.mode-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.mode-btn {
+    padding: 15px 30px;
+    font-size: 16px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.mode-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.light-btn {
+    background-color: #c2a3fd;
+    color: black;
+}
+
+.dark-btn {
+    background-color: black;
+    color: white;
+}
+
+.switch {
+  margin: 10px 0 0 10px;
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.DarkMode_Text {
+    position: absolute;
+    top: 0px;
+    left: 80px;
+    font-size: 8px;
+    color: black;
+}
+
+body.dark-mode .DarkMode_Text h1 {
+  color: rgb(254, 246, 246);
+}
+
+body.dark-mode {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+  border-radius: 34px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: rgb(255, 255, 255);
+  transition: 0.4s;
+  border-radius: 50%; 
+}
+
+input:checked + .slider {
+  background-color: #000000;
+  background-color: rgb(110, 109, 109);
+}
+
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
+.container {
+  position:absolute;
+  top: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 650px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 8px;
+  border-radius: 8px;
+  background-color: #fbf9f9;
+  color: #060404;
+}
+
+body.dark-mode {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.task-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.task-input input {
+  flex: 1;
+  padding: 5px;
+}
+
+.task-input button {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #28a745;
+  opacity: 0.9;
+}
+
+body.dark-mode .completed {
+  color: #7be087;
+}
+
+#sortAZ {
+  margin-top: 10px;
+}
+
+.container {
+  margin-top: 300px;
+}
+
+.taskList {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0 0;
+}
+
+.taskItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  gap: 10px;
+
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Completed task visuals */
+.taskItem.completed {
+  background-color: #e1d0e8;
+  border-color: #6e4c9e;
+  color: #f9f9f9;
+}
+
+.taskItem.completed .taskText {
+  color: #8975c5;
+}
+
+/* LM hover */
+.taskItem:hover {
+  background-color: #cdb5ff;
+  box-shadow: 0 2px 8px rgba(84, 81, 245, 0.08);
+}
+
+.taskItem.selected {
+  background-color: #e8e8ff;
+  border-color: #5451f5;
+  box-shadow: 0 2px 8px rgba(84, 81, 245, 0.2);
+}
+
+.taskItem.selected:hover {
+  background-color: #dcdcf5;
+}
+
+.taskItem.dragging {
+  opacity: 0.6;
+  transform: scale(0.99);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.taskCheckbox {
+  width: 18px;
+  height: 18px;
+  margin-right: 10px;
+  cursor: pointer;
+  accent-color: #5451f5;
+}
+
+body.dark-mode .taskItem {
+  background-color: #f4efef;
+  border-color: #ede9e9;
+}
+
+/* DM hover */
+body.dark-mode .taskItem:hover {
+  background-color: #cdb5ff;
+}
+
+body.dark-mode .taskItem.selected {
+  background-color: #f5f5f8;
+  border-color: #5451f5;
+}
+
+body.dark-mode .taskItem.completed {
+  background-color: #e1d0e8;
+  border-color: #5451f5;
+  color: #e1d0e8;
+}
+
+body.dark-mode .taskItem.completed .taskText {
+  color: #a875c5;
+}
+
+.taskText {
+  flex: 1;
+  word-wrap: break-word;
+  font-size: 16px;
+}
+
+.taskButtons {
+  display: flex;
+  gap: 8px;
+}
+
+.taskButtons button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.completeBtn, .editBtn, .deleteBtn {
+  background-color: #7a4dce;
+  color: white;
+}
+
+.completeBtn:hover {
+  background-color: #21f073;
+}
+
+/* delete */
+.deleteBtn:hover {
+  background-color: #e74c3c;
+}
+
+body.dark-mode .completeBtn, 
+body.dark-mode .editBtn, 
+body.dark-mode .deleteBtn {
+  background-color: #7a4dce;
+}
+
+body.dark-mode .completeBtn:hover, 
+body.dark-mode .editBtn:hover {
+  background-color: #21f073;
+}
+
+body.dark-mode .deleteBtn:hover {
+  background-color: #c0392b;
+}
+
+.buttons button {
+  padding: 10px 15px;
+  margin: 5px;
+  background-color: #6b66c6;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.buttons button:hover {
+  background-color: #d1a4b1
+}
+
+body.dark-mode .buttons button {
+  background-color: #d1a4b1
+}
+
+/* sort button */
+body.dark-mode .buttons button:hover {
+  background-color: #e2e2ea;
+}.buttons button {
+  padding: 5px 15px;
+  margin: 5px;
+  background-color: #6b66c6;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background-color 0.2s ease;
+}
+
+.buttons button:hover {
+  background-color: #e2e2ea;
+  color: #0b0909;
+}
+
+body.dark-mode .buttons button {
+  background-color: #6b66c6;
+}
+
+body.dark-mode .buttons button:hover {
+  background-color: #e2e2ea;
+  color: #0b0909;
+}
